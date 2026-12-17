@@ -1,0 +1,8 @@
+asset_id,category,name,description,status,source_or_creator,license,approval_notes
+CHAR-REN,character,Ren,19-year-old lead; dark hair and navy armor,planned,original production,original,Model sheet required
+CHAR-MIRA,character,Mira,20-year-old scholar-warrior; silver-black hair,planned,original production,original,Model sheet required
+CHAR-VEILED-KING,character,The Veiled King,Masked antagonist,planned,original production,original,Keep face concealed early
+ENV-ARUN,environment,Kingdom of Arun,Fictional Myanmar-inspired kingdom,planned,original production,original,Not historical reference
+ENV-CHRONICLE,environment,Forbidden Chronicle,Ancient inscription chamber,planned,original production,original,Create readable prop text
+PROP-REN-SWORD,prop,Ren's old sword,Distinctive inherited weapon,planned,original production,original,Design turnaround required
+AUDIO-MAIN-THEME,audio,Main theme,Original series theme,planned,original production,original,No unlicensed samples
